@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+
+        <link rel="stylesheet" href="style.css">
+        <title>Przewodnik obrazowania medycznego</title>
+        
+
+    </head>
+    <header>
+        <a href="strona_glowna.html"><h1>Techniki obrazowania medycznego</h1></a>
+        <nav class="main-nav">
+            <a href="przewodnik.html">Przewodnik</a>
+            <a href="slownik_pojec.html">Słowniczek pojęć</a>
+            <a href="ucz_sie.html">Ucz się</a>
+            <a href="o_nas.html">Źródła</a>
+            <a href="logowanie.html">Zaloguj się</a>
+        </nav>
+    </header>
+
+    
+    <body>
+
+        <select id="metoda1">
+            <option value="MRI">MRI</option>
+            <option value="PET">PET</option>
+            <option value="X-ray">X-ray</option>
+            <option value="CT">CT</option>
+            <option value="USG">USG</option>
+        </select>
+
+        <select id="metoda2">
+            <option value="MRI">MRI</option>
+            <option value="PET">PET</option>
+            <option value="X-ray">X-ray</option>
+            <option value="CT">CT</option>
+            <option value="USG">USG</option>
+
+        </select>
+
+        <table>
+            <tr>
+                <th>Kryterium</th>
+                <th id="nazwa1"></th>
+                <th id="nazwa2"></th>
+            </tr>
+            <tr>
+                <td>Promieniowanie</td>
+                <td id="promieniowanie1"></td>
+                <td id="promieniowanie2"></td>
+            </tr>
+            <tr>
+                <td>Zastosowanie</td>
+                <td id="zastosowanie1"></td>
+                <td id="zastosowanie2"></td>
+            </tr>
+
+            <tr>
+                <td>Obraz</td>
+                <td><img id="obraz1" src="" alt="Podgląd badania 1" width="150"></td>
+                <td><img id="obraz2" src="" alt="Podgląd badania 2" width="150"></td>
+            </tr>
+
+        </table>
+
+        <script src="obrazowanie.js"></script>
+        <script src="skrypt.js"></script>
+
+    </body>
+
+    
+
+
+</html>
