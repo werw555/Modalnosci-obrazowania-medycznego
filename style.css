@@ -57,3 +57,14 @@ button {
 button:hover {
   background-color: #0056b3;
 }
+
+/* TABELKA */
+
+table {
+  border-collapse: collapse;
+  border: 1px solid;
+}
+
+th, td {
+  padding: 10px;
+}
