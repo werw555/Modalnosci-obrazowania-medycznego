@@ -4,3 +4,4 @@ Rzeczy do zmienienia/zrobienia:
 - Zacząć ogarniać cssa. Znaleść ładne czcionki
 - Dodać do przewodnika obrazki i żeby wyświetlał się opis jak się na nie najezdza
 - Zrobić żeby quizz odsyłal info o odpowiedziach i generował wykres
+- dać czcionke do źródła
