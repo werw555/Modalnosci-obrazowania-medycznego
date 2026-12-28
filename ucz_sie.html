@@ -4,30 +4,102 @@
         <meta charset="UTF-8">
 
         <link rel="stylesheet" href="style.css">
-        <title>Quiz</title>
+        <title>Ucz się</title>
         
         <script src="skrypt.js"></script>
     </head>
-    <header>
-        <a href="strona_glowna.html"><h1>Techniki obrazowania medycznego</h1></a>
-        <nav class="main-nav">
-            <a href="przewodnik.html">Przewodnik</a>
-            <a href="slownik_pojec.html">Słowniczek pojęć</a>
-            <a href="ucz_sie.html">Ucz się</a>
-            <a href="o_nas.html">Źródła</a>
-            <a href="logowanie.html">Zaloguj się</a>
+    <header class="header-nav">
+        <a class="a-nav" href="strona_glowna.html"><h1>Techniki obrazowania medycznego</h1></a>
+        <nav class="nav-nav">
+            <a class="a-nav" href="przewodnik.html">Przewodnik</a>
+            <a class="a-nav" href="slownik_pojec.html">Słowniczek pojęć</a>
+            <a class="a-nav" href="ucz_sie.html">Ucz się</a>
+            <a class="a-nav" href="zrodla.html">Źródła</a>
+            <a class="a-nav" href="logowanie.html">Zaloguj się</a>
         </nav>
-        
     </header>
   <body>
-    <h1>To będzie strona z quizem</h1>
-      <form>
-          <label for="pytanie1">Pytanie 1:</label>
-          <select id="pytanie1" name="pytanie1">
-              <option value="opcja1">Opcja 1</option>
-              <option value="opcja2">Opcja 2</option>
-              <option value="opcja3">Opcja 3</option>
-          </select>
+      <form id="quizForm" action="#" method="POST">
+        <h2>Sprawdź swoją wiedzę!</h2>
+        <p>Zaznacz odpowiedzi</p>
+        <fieldset>
+            <legend>1. Czy USG jest fajne?</legend>
+            <label><input type="radio" name="q1" value="Tak"> Tak</label>
+            <label><input type="radio" name="q1" value="Nie"> Nie</label>
+            <label><input type="radio" name="q1" value="Nie wiem"> Nie wiem</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>2. Czy MRI coś tam?</legend>
+            <label><input type="radio" name="q2" value="Tak"> Tak</label>
+            <label><input type="radio" name="q2" value="Nie"> Nie</label>
+            <label><input type="radio" name="q2" value="Nie wiem"> Nie wiem</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>3. Eoeoeoeoeoeo</legend>
+            <label><input type="radio" name="q3" value="Tak"> Tak</label>
+            <label><input type="radio" name="q3" value="Nie"> Nie</label>
+            <label><input type="radio" name="q3" value="Nie wiem"> Nie wiem</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>4. Czy jest dzisiaj ładna pogoda?</legend>
+            <label><input type="radio" name="q4" value="Tak"> Tak</label>
+            <label><input type="radio" name="q4" value="Nie"> Nie</label>
+            <label><input type="radio" name="q4" value="Nie wiem"> Nie wiem</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>5. Czy lubisz stripsy z KFC?</legend>
+            <label><input type="radio" name="q5" value="Tak"> Tak</label>
+            <label><input type="radio" name="q5" value="Nie"> Nie</label>
+            <label><input type="radio" name="q5" value="Nie wiem"> Nie wiem</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>6. Czy minuta to 100 sekund?</legend>
+            <label><input type="radio" name="q6" value="Tak"> Tak</label>
+            <label><input type="radio" name="q6" value="Nie"> Nie</label>
+            <label><input type="radio" name="q6" value="Nie wiem"> Nie wiem</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>7. Ile masz lat?</legend>
+            <label><input type="radio" name="q7" value="Tak"> Tak</label>
+            <label><input type="radio" name="q7" value="Nie"> Nie</label>
+            <label><input type="radio" name="q7" value="Nie wiem"> Nie wiem</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>8. Było 67 haha</legend>
+            <label><input type="radio" name="q8" value="Tak"> Tak</label>
+            <label><input type="radio" name="q8" value="Nie"> Nie</label>
+            <label><input type="radio" name="q8" value="Nie wiem"> Nie wiem</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>9. Wracamy do początku. Czy USG jest fajne?</legend>
+            <label><input type="radio" name="q9" value="Tak"> Tak</label>
+            <label><input type="radio" name="q9" value="Nie"> Nie</label>
+            <label><input type="radio" name="q9" value="Nie wiem"> Nie wiem</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>10. Czy kochasz wielkiego brata?</legend>
+            <label><input type="radio" name="q10" value="Tak"> Tak</label>
+            <label><input type="radio" name="q10" value="Nie"> Nie</label>
+            <label><input type="radio" name="q10" value="Nie wiem"> Nie wiem</label>
+        </fieldset>
+
+        <button class="button-form" type="submit">Zakończ quiz i pokaż wynik</button>
       </form>
+
+    <div id="sekcjaWyniku" style="display: none;">
+        <h3 id="wynikTekst"></h3>
+        <button type="button" onclick="location.reload()">Rozwiąż ponownie</button>
+    </div>
+
+      <script src="quiz.js"></script>
   </body>
 </html>
