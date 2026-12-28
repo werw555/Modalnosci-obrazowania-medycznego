@@ -1,12 +1,21 @@
 /* USTAWIENIA CAŁEJ STRONY */
+
+@font-face {
+  font-family: "Offside-Regular";
+  src: url("./czcionki/Offside-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 body {
-  font-family: Georgia;
+  font-family: Offside-Regular;
   background-color: #f0f0f0;
 }
 
-/* NAGŁÓWEK */
+/* NAWIGACJA */
 
-header {
+.header-nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -20,20 +29,16 @@ header {
 }
 
 
-h1 {
+.h1-nav {
     margin: 0;
 }
 
-/*NAWIGACJA*/
 
-.main-nav {
+.nav-nav {
     display: flex;
     gap: 25px;
 }
 
-.second-nav {
-  color: black;
-}
 
 /*LINKI*/
 
@@ -51,6 +56,21 @@ section {
 /* PRZYCISKI */
 button { 
   padding: 10px 20px; 
+  cursor: pointer;
+  padding: 12px 20px;
+
+}
+
+.button-form {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 50%;
+  margin-top: 20px;
+  font-size: 16px;
 }
 
 /* EFEKT PO NAJECHANIU NA PRZYCISK */
