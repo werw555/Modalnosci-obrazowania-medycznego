@@ -2,23 +2,25 @@
 <html lang="pl">
     <head>
         <meta charset="UTF-8">
-
-        <link rel="stylesheet" href="style.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="css/style.css">
         <title>Ucz się</title>
         
-        <script src="skrypt.js"></script>
+        <script src="lib/chart.umd.js"></script>
+        <script src="js/quiz.js" defer></script>
     </head>
-    <header class="header-nav">
-        <a class="a-nav" href="strona_glowna.html"><h1>Techniki obrazowania medycznego</h1></a>
-        <nav class="nav-nav">
-            <a class="a-nav" href="przewodnik.html">Przewodnik</a>
-            <a class="a-nav" href="slownik_pojec.html">Słowniczek pojęć</a>
-            <a class="a-nav" href="ucz_sie.html">Ucz się</a>
-            <a class="a-nav" href="zrodla.html">Źródła</a>
-            <a class="a-nav" href="logowanie.html">Zaloguj się</a>
-        </nav>
-    </header>
-  <body>
+    <body>
+        <header class="header-nav">
+            <a class="a-nav" href="index.html"><h1>Techniki obrazowania medycznego</h1></a>
+            <nav class="nav-nav">
+                <a class="a-nav" href="przewodnik.html">Przewodnik</a>
+                <a class="a-nav" href="slownik_pojec.html">Słowniczek pojęć</a>
+                <a class="a-nav" href="ucz_sie.html">Ucz się</a>
+                <a class="a-nav" href="zrodla.html">Źródła</a>
+                <a class="a-nav" href="logowanie.html">Zaloguj się</a>
+            </nav>
+        </header>
+  
       <form id="quizForm" action="#" method="POST">
         <h2>Sprawdź swoją wiedzę!</h2>
         <p>Zaznacz odpowiedzi</p>
@@ -97,9 +99,16 @@
 
     <div id="sekcjaWyniku" style="display: none;">
         <h3 id="wynikTekst"></h3>
-        <button type="button" onclick="location.reload()">Rozwiąż ponownie</button>
+
+        <div style="width: 300px; height: 300px; margin: 20px auto;">
+                <canvas id="wykresQuizu"></canvas>
+        </div>
+
+
+        <button class="button-form" type="button" onclick="location.reload()">Rozwiąż ponownie</button>
     </div>
 
-      <script src="quiz.js"></script>
+
   </body>
 </html>
+
