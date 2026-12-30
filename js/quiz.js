@@ -1,3 +1,5 @@
+// Tu js obsługuje quiz
+
 // Odpowiedzi do pytań
 
 const kluczOdpowiedzi = {
