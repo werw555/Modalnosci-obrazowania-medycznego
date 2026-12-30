@@ -40,5 +40,25 @@ document.getElementById("quizForm").addEventListener("submit", function(event) {
 
   document.getElementById("quizForm").style.display = "none";
   document.getElementById("sekcjaWyniku").style.display = "block";
+  
+  // Tu się wykres rysuje
+  const ctx = document.getElementById("wykresQuizu");
+  new Chart(ctx, {
+    type: 'pie',
+    data: {
+      labels: ['Poprawne', 'Błędne'],
+      datasets: [{
+        data: [dobrze, zle],
+        backgroundColor: ['#4CAF50', '#F44336']
+      }]
+    },
+    options: {
+      responsive: true,
+      plugins: {
+        legend: {
+          position: 'bottom'
+        }
+      }
+    }
+  });
 });
-
