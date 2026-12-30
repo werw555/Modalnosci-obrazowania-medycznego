@@ -1,3 +1,5 @@
+// Dane do porównywarki
+
 const daneMedyczne = {
     "MRI":{
         "nazwa": "Rezonans magnetyczny",
